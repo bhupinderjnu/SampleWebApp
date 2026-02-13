@@ -51,3 +51,5 @@ jobs:
         slot-name: 'production'
         publish-profile: ${{ secrets.AzureAppService_PublishProfile_2a1dde34b5734438b5969db821fe7d9d }}
         package: '*.jar'
+        # Enable Java runtime stack
+        
