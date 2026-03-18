@@ -9,11 +9,19 @@ This repository contains a calculator application with:
 	Code quality checks (Checkstyle)
 Project Structure
 	.
+	
 	├── src/example/              # Source code
+	
 	├── build/classes/           # Compiled classes
+	
 	├── WebContent/              # Web-related files (if applicable)
+	
 	├── .github/workflows/       # CI/CD configuration
+	
 	├── build.xml                # Ant build file
+	
 	├── TestCalculator_JUnitResult.txt.txt  # Test results
+	
 	├── checkstyle_errors.xml    # Code style report
+	
 	├── sun_checks.xml           # Checkstyle rules
