@@ -39,6 +39,8 @@ public class TestCalculator {
 		  double result = calc.multiply(2.5, 100);
 		  org.junit.Assert.assertEquals(250, result, 0);
 	 }
+
+
 	 
 	 @Test
 	 public void testDivide() {
