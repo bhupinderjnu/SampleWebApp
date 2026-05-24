@@ -1,4 +1,4 @@
-package math_karthik;
+package math;
 
 public class Calculator {
   
